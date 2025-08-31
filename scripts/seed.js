@@ -25,3 +25,14 @@ export default async () => {
     console.error(error)
   }
 }
+
+// import { db } from 'src/lib/db'
+
+// export default async () => {
+//   await db.snippet.create({
+//     data: {
+//       title: 'First Snippet',
+//       content: 'This is a test snippet',
+//     },
+//   })
+// }
